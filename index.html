@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo Item Card | Stage 0</title>
+  <meta name="description" content="A clean, modern, and testable Todo card component built for Stage 0 testing.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app-container">
+    <article class="todo-card" data-testid="test-todo-card" role="region" aria-labelledby="todo-title-id">
+      
+      <header class="card-header">
+        <h2 id="todo-title-id" class="todo-title" data-testid="test-todo-title">Finish Project Proposal</h2>
+        <span class="status-badge" data-testid="test-todo-status" id="status-indicator">In Progress</span>
+      </header>
+
+      <p class="todo-description" data-testid="test-todo-description">
+        Finalize the budget sheet and technical architecture diagrams for the Q2 roadmap presentation.
+      </p>
+
+      <section class="card-stats" aria-label="Task Details">
+        <div class="stat-item">
+          <span class="stat-label">Priority</span>
+          <div class="stat-value priority-high" data-testid="test-todo-priority">
+            High
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Due Date</span>
+          <time class="stat-value" datetime="2026-03-01T18:00:00Z" data-testid="test-todo-due-date">
+            Due Mar 1, 2026
+          </time>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Time Left</span>
+          <time class="stat-value" data-testid="test-todo-time-remaining" id="time-remaining-value" aria-live="polite">
+            Calculating...
+          </time>
+        </div>
+      </section>
+
+      <ul class="tags-container" data-testid="test-todo-tags" role="list" aria-label="Tags">
+        <li class="tag-pill" data-testid="test-todo-tag-work">Work</li>
+        <li class="tag-pill" data-testid="test-todo-tag-urgent">Urgent</li>
+        <li class="tag-pill">Design</li>
+      </ul>
+
+      <footer class="card-footer">
+        <div class="actions-left">
+          <label class="complete-toggle-container">
+            <input type="checkbox" class="checkbox-custom" data-testid="test-todo-complete-toggle" id="complete-toggle" aria-label="Mark task as complete">
+            <span class="toggle-label">Complete</span>
+          </label>
+        </div>
+        
+        <div class="actions-right">
+          <button class="btn-icon btn-edit" data-testid="test-todo-edit-button" aria-label="Edit Task" id="edit-button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+          </button>
+          <button class="btn-icon btn-delete" data-testid="test-todo-delete-button" aria-label="Delete Task" id="delete-button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+          </button>
+        </div>
+      </footer>
+
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
