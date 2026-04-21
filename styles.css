@@ -45,7 +45,6 @@ body {
   justify-content: center;
 }
 
-/* Card Styling */
 .todo-card {
   background-color: var(--card-bg);
   border: 1px solid var(--border);
@@ -84,7 +83,6 @@ body {
   color: var(--text-muted);
 }
 
-/* Header */
 .card-header {
   display: flex;
   justify-content: space-between;
@@ -114,14 +112,12 @@ body {
   color: var(--success);
 }
 
-/* Content */
 .todo-description {
   color: var(--text-muted);
   font-size: 0.9375rem;
   margin-bottom: 20px;
 }
 
-/* Stats Grid */
 .card-stats {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -155,7 +151,6 @@ body {
 .priority-medium { color: var(--medium); }
 .priority-low { color: var(--low); }
 
-/* Tags */
 .tags-container {
   display: flex;
   flex-wrap: wrap;
@@ -174,7 +169,6 @@ body {
   border: 1px solid rgba(99, 102, 241, 0.2);
 }
 
-/* Footer Actions */
 .card-footer {
   display: flex;
   justify-content: space-between;
@@ -194,7 +188,6 @@ body {
   gap: 8px;
 }
 
-/* Checkbox Toggle */
 .complete-toggle-container {
   display: flex;
   align-items: center;
@@ -241,7 +234,6 @@ body {
   color: var(--text-main);
 }
 
-/* Buttons */
 .btn-icon {
   background: transparent;
   border: 1px solid var(--border);
@@ -275,7 +267,6 @@ body {
   border-color: rgba(239, 68, 68, 0.2);
 }
 
-/* Responsive */
 @media (max-width: 480px) {
   .todo-card {
     max-width: 100%;

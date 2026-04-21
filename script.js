@@ -1,8 +1,3 @@
-/**
- * Todo Card Logic
- * Handles time remaining calculation, status toggling, and dummy actions.
- */
-
 document.addEventListener('DOMContentLoaded', () => {
   const completeToggle = document.getElementById('complete-toggle');
   const todoCard = document.querySelector('.todo-card');
@@ -11,9 +6,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const editButton = document.getElementById('edit-button');
   const deleteButton = document.getElementById('delete-button');
 
-  // 1. Calculate Time Remaining
-  // Setting a due date relative to the current simulation time (April 21, 2026)
-  // For the sake of this demo, we'll use a fixed date that is 3 days ahead of "now"
   const dueDate = new Date('2026-04-24T12:00:00'); 
 
   function updateTimeRemaining() {
@@ -46,17 +38,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     timeRemainingEl.textContent = timeText;
     
-    // Update title for accessibility if needed
     timeRemainingEl.setAttribute('datetime', dueDate.toISOString());
   }
 
-  // Initial calculation
   updateTimeRemaining();
   
-  // Refresh every 60 seconds
   setInterval(updateTimeRemaining, 60000);
 
-  // 2. Handle Checkbox Toggle
   completeToggle.addEventListener('change', () => {
     if (completeToggle.checked) {
       todoCard.classList.add('done');
@@ -69,7 +57,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // 3. Dummy Actions
   editButton.addEventListener('click', () => {
     console.log('Edit clicked for todo item');
   });
@@ -79,7 +66,4 @@ document.addEventListener('DOMContentLoaded', () => {
     alert('Delete clicked');
   });
 
-  // 4. Keyboard Support (ARIA/Focus)
-  // Checkbox is already focusable. Buttons are already focusable.
-  // Adding enter key support for the delete button alert is default for <button>.
 });
